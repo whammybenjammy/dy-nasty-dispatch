@@ -3,13 +3,57 @@
   "week": 13,
   "date": "2026-12-09",
   "cutoff": "2026-12-10T03:30:47.992031+00:00",
-  "headline": "The basement has declared war",
-  "deck": "Two bottom-feeders wreck the playoff race. The top seed is settled. Everything else is a knife fight.",
-  "teaser": "Florida Man and Jaxson Five deliver December sabotage, a $69 waiver claim pays off, and the September blockbuster returns for a final-week revenge game.",
+  "headline": "The basement chose violence.",
+  "deck": "Five combined wins. Two playoff hopefuls ruined. One $69 shitpost.",
+  "teaser": "Florida Man and Jaxson Five wreck the playoff race. Team Whammy spends $69 for the meme. One week left until playoff chaos.",
   "byline": "The Dispatch Editorial Staff",
   "status": "Final recap",
-  "hero": "basement.svg",
-  "hero_alt": "Florida Man and Jaxson Five disrupt the playoff building",
-  "hero_caption": "Editorial illustration · The Dispatch visual desk",
-  "path": "2026/week-13/"
+  "hero": "chaos.webp",
+  "hero_alt": "Florida Man and Jaxson Five wreak cartoon playoff havoc",
+  "hero_caption": "AI-generated editorial parody · The Dispatch visual desk",
+  "path": "2026/week-13/",
+  "matchups": [
+    {
+      "id": "final-boss",
+      "headline": "Final boss unlocked",
+      "image": "final-boss.webp",
+      "alt": "A cartoon top seed lounges on a football throne over a defeated rival.",
+      "score": "rbuehrer 129.32 – Keith-Top Finch-Bottom 75.84"
+    },
+    {
+      "id": "florida-man",
+      "headline": "Florida Man arrested for playoff interference",
+      "image": "florida-man.webp",
+      "alt": "A cigar-smoking alligator drives a golf cart through a playoff roadblock.",
+      "score": "Florida Man 86.26 – cknoch 83.58"
+    },
+    {
+      "id": "nice",
+      "headline": "Nice.",
+      "image": "nice.webp",
+      "alt": "A fictional Team Whammy mascot holds an enormous $69 waiver receipt and an empty wallet.",
+      "score": "Team Whammy 127.26 – cowill 119.22"
+    },
+    {
+      "id": "comeback-tour",
+      "headline": "Jaxson Five: The one-night-only comeback tour",
+      "image": "comeback-tour.webp",
+      "alt": "A fictional football boy band performs next to a crying cartoon foot.",
+      "score": "Jaxson Five 94.64 – Kelsey Plum’s Toes 90.80"
+    },
+    {
+      "id": "bulldozer",
+      "headline": "Scored 135.62. Still got cooked.",
+      "image": "bulldozer.webp",
+      "alt": "A football mascot drives a bulldozer toward a scoreboard showing 135.62.",
+      "score": "eboelstler 158.76 – Gocatsgo2003 135.62"
+    },
+    {
+      "id": "runner-up",
+      "headline": "The king of second place strikes again",
+      "image": "runner-up.webp",
+      "alt": "A bored cartoon king sits on a second-place podium beside three runner-up trophies.",
+      "score": "2nd place purgatory 108.66 – Tyler Sucks 60.80"
+    }
+  ]
 }
